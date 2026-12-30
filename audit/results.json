@@ -1,0 +1,2668 @@
+{
+  "modules": {
+    "AnalysisBounds.lean": "a51bab7f4a8f8334e388f20ef4b6c8c9b501218649280efcdbbafe522c326486",
+    "ArrayHeavy.lean": "7fa37bc733003a7ce09426cf8db33cb8786925e5ee0c7db7a96aecf3f1c846c3",
+    "ArrayLoss.lean": "97e8ba251e5d182ac6b752060bd04806b93a5ae477ccd6b5936a0aeb0e359402",
+    "ArrayMass.lean": "30994b715af229d920cd21055d8feff861845e1abd89182c99cb3eda963f5891",
+    "ArrayPacket.lean": "eef2a909989516ab44b040cbc89ce2b90e4b80b822ffc3e9caaed83810261a12",
+    "ArrayRelabel.lean": "0bcf3c5e07d7366b9edac45b7a4439a74bf8de8ff98720fd840201636002324e",
+    "ArraySupport.lean": "4ac69f76652da06a49339a74b452c13e6c9045f6b99a9e79e6d183a4f5ef0b0e",
+    "BitAllPairs.lean": "438413639f74be9d29e609464b0b5eef656b792dab86886ef4e07c316cc00a5f",
+    "BitFractionTheorem.lean": "db05afeaec8b10abad3129d5c8f8134fd4cf75e156534bb8735e105fe4c7c95a",
+    "BitLower.lean": "18a2a4aa3e0519393cb8b17963bde6a33febdc743125fc0fcd59c9af6a90e7b7",
+    "BitThreshold.lean": "1d0c1360489126874737d069d03785e7c6bf9513d71cabbcc80df96ab3551c5e",
+    "BitUpper.lean": "70af32508e42e71dafbe4110671a36822516e3395c27db847bd60273e31876a3",
+    "BitWeak.lean": "50f4c46c086a3856d75c700363c049c2dad32205d6b9e00048f81f22ee16dabc",
+    "BlockTri.lean": "3111c250ed8570b173f206bd65a0150751a54a6c6f0ceeddb2bafa3a69e018a3",
+    "BlockTriDefs.lean": "1f1ba6fbfa754af5b7304be812aabec363bf63e4dd086a615be733a0fe4b6f09",
+    "BlockTriMask.lean": "e28caea448e63fc0242007fd5591c8ab5a1d19e8650582c85be1df25f994c88c",
+    "BlockTriMass.lean": "3a98de285aaa7e2127040e375b0cc974fe543e3f61be2b14fe2e9bb29433b4eb",
+    "BlockTriMinor.lean": "ca9c76d72fe9bdda3f9ea0a7d8ac4522a2930652fae1ab8f75fd79ac8dc075fe",
+    "BlockTriParent.lean": "9525fe838d07a99bf1544fcaa9e2f4d27ffd5316f8b2930db244ec87377ff12f",
+    "BlockTriPrev.lean": "16fba2abc8e58ffae6bbc7dc8bb90a37b852e4f0cf625882faac3d7d1337d36c",
+    "BlockTriReindex.lean": "9371c8e01173a520f40661a23a803129d503d2759d6bc2daa965b09e4a8d23c8",
+    "BlockTriRound.lean": "8bd720bc0b2a0fdcf2086e761736da40390267130dd1bd1edb7b8009126ca841",
+    "Boundary.lean": "c7578408f1ae81e6a52798f39b1c9107e05ce21d95a6f76dd33d322ae9a73d8e",
+    "BoundaryCone.lean": "ee132106c6cd1076ba3a0c6cfc1ff836df8a2cf8ace908659d9b322c6d00bdd5",
+    "BoundaryFinal.lean": "b80bfae69c1a6113d87a95187c327dbb513c112d66c0c4cff9b27a4a72ffd5c8",
+    "BoundaryMain.lean": "c973d8621c10735f4de057a86fc30c4d83c492e377cb5666ae9613516486b0a8",
+    "Compress.lean": "ae304092a283a04584d7e1b9daaafc39b05a4424044fa8cab3dd7465daa3cb62",
+    "CrossList.lean": "f9667f48fbdb38505d7b959a6870b680987ee3a7d2c382604e116186d2582398",
+    "CrossListActual.lean": "b9917c74a6080857ae888ff173bcbf2af237ec66a55ee9b7785e7ef184a304bf",
+    "CrossListLayout.lean": "ca16b6a8bd10795cf4bda2c10d2ac50a3497a6e28c1c7edbbc427977d0454347",
+    "Digits.lean": "95ebffeea7ecf1a411f264919873240e6a0330f2c72d7e6071c4e3cf72b41210",
+    "DigitsNodes.lean": "eed0cb1782ad8439e6c924acc75ad8668b0945fa29a15d5aab998b3e140b63d4",
+    "DigitsPeak.lean": "977ef2153e659cd25deb44e4e781dae5b830fd453adfa97cfa814e21359304bd",
+    "DigitsRequest.lean": "e7e830dfd8938878340ae0c352630ec711529452efe8a00cdb1bfdf02fa18068",
+    "Dyadic.lean": "de2b82f23299b13737e898a55559d1768762fad3b5bd5f217aba45511a668a42",
+    "DyadicPath.lean": "feed585780a1f57b627ecd9806ff2adffbbbb2c6e843671f97266a64a4fec10d",
+    "Exterior.lean": "38e6185aec41dc60186e206d6fba75c938e285e44c0e21f4547d685ee7d76147",
+    "ExteriorCount.lean": "fc11b42b6c6dbedca200fd0059742ff8f5cafa29056b41a45f04db8bfb03c314",
+    "ExteriorForm.lean": "46787fc995d83237585a35d777488bbcaa40714a7640b612376b3a2050fa8ca9",
+    "ExteriorOrder.lean": "51a19ab385abd927e84a9206abc7e9396d3a131591635cfe7b3279a60d4dfe65",
+    "ExteriorTensor.lean": "3ab66d65caefe61d97fa50846eac472371529402699ad8533a96e8c95248f2f6",
+    "Fraction.lean": "57c53b55d7f91a8aeef9c98be4f6c38c02b4db818c608a48468b852a591cdfe6",
+    "FractionAll.lean": "8fdba384ad988260cf6add194db446946bd32c01865b302f21782229562be0c7",
+    "FractionBudget.lean": "920e6cea2d01bee928c2c8675cb8ed8bcae973205783fae213d7aa351df640ac",
+    "FractionCodec.lean": "d4d1e9e10f4c9db1ab272f770cf67ff9ad7c443806bf4009c8bce12cc2348ead",
+    "FractionEnvelope.lean": "4bb52e9cc18e46ab0dcf5f4d27929281ac2037c75276383ae494d8b75dffe785",
+    "FractionLoss.lean": "4246c155afd7342396d645c81d7acdde1ed6150b1a9c75cd19f6d0a586b1d00d",
+    "FractionModulus.lean": "946660a3fc3203e8061ed4c05e01513c8705b4cd3e4cad3bb69719961de276f5",
+    "FractionNear.lean": "dd4e3f576d0baf85fb630eeb0b84f785d56af386dc0977d6b12233f1fda67f41",
+    "FractionOuter.lean": "a75fed1df92b3020337d27b9f941f65a586abe7266c3c858d52511a1bf9555da",
+    "FractionOuterCost.lean": "15d8f49cda7df0449182b71191e3f7b2520623a29b97d22e608953203f71cf6d",
+    "FractionOutside.lean": "8ab1b9f9654827ddfd0f89c370cfa034aebb3949867743bcce35a19f3d474a98",
+    "FractionPath.lean": "6272ee46b4654bbd37c45c0ff8c158fc154f8b67a9b4ecdfbf97b88fa10aa9a0",
+    "FractionPrices.lean": "d5756b8062a95049c1d2da5a847f79773aba06d4531319075b3f72853a5277b1",
+    "FractionRoles.lean": "bda102be3aca1ee65481b047de9aa8c0f0bc286b04f4a79097c75facea4f81f1",
+    "FractionTag.lean": "025e167e383dd9e26f37396130cab4f19120313c858a87540347455b51cffdb9",
+    "FractionVary.lean": "55ed3e877678ab831482806a7d06fe50870ed807434ae679746d222989f794f1",
+    "FractionWalk.lean": "d73155b0a33074fe568f3272322f916aef2c4cd9af52d578e060e7db739a16fe",
+    "GateConvert.lean": "06f08e4dc93254a58116d779c79fd6ebfd97b0e17dc6a3a0aa25b8c05df0bb90",
+    "GateDefs.lean": "e96e534f8f4d6495901fc20bc38ed61d155701fc6085d641f9804d466f3b7872",
+    "GateTree.lean": "dd76644be78fc83aa386bb661702a5479be09ba12b17090297c3c313b9dc9710",
+    "HeavyMass.lean": "3964e160dc972082b575a4716b8f153a87bc2c439474e6edf4206c2b5dc21f39",
+    "HilbertExample.lean": "7b998a117f9c0db9857438642986d44867d592be3b6298b641b6982832b801de",
+    "Interpolation.lean": "6210b948fb10072798b2bae1958f55accfdba61951d88a929a3095034095aac2",
+    "InterpolationBudget.lean": "29d6495fd9aff26afb1cb52cdff6e546b8ab6edcf4699b81054313bdec9acf1c",
+    "InterpolationDigits.lean": "1fb260cba3d6fc49455c70841b70eef492ebb7bf6acb294374398b728e823220",
+    "InterpolationRate.lean": "a67f06a09a07fe09b9c490aec61c00048c5c5e71c9c969b8954ed34864d3ca74",
+    "KleinMain.lean": "fd43fb1b6a9fb7254edda522e03210e6a2f4ad37566b693dc4af23fa7cdce415",
+    "KleinWindows.lean": "92c32ab757c57fd87f11bc0b32ad17ab511c3bc1d4901629a4a5c919f76d755d",
+    "LocalSizeTrim.lean": "bdc0b832898eaad74b5574927ddb1a32fa2734b05988c1b0615da3f0390a87a5",
+    "MainResults.lean": "235b9b535da9723fcdfa5e6f7db941ff6f68ab6f662878003f0afc5dc7d53593",
+    "MinorActive.lean": "5cc59bcd5e66ab57d573b9786ea239e9744b3f69d89fa8ce821f7cb80bb6cb9c",
+    "MinorBounds.lean": "74b83b206ebacecd77150f2ae95987dab5c79851bcec3f253188343c62fc6827",
+    "MinorCore.lean": "abb40701416d5c76d0d5538477db4e9ea33460134a6f9d9b5ff862d4bf4b0599",
+    "MinorDFT.lean": "a144b82bc3010867fa5eb23521c64f2c12708a0a8a9662600504bddae34a6cd9",
+    "MinorFold.lean": "2aa93961a60d3dcbdfa9695c4b78af8ebfbe72e57c40a4dc1b19d7d387d5bfe7",
+    "MinorLP.lean": "21b0faf6797741c234a0950fe7b80ab0defca4de42a027cee6417ac9c1313adc",
+    "MinorPhase.lean": "66294c642561084ed4b624121fec25f06a6e36bde2fe2adfdd01b156567b45d7",
+    "MinorResult.lean": "91043974c64f4427f5331f11094a8de787a51f50303507374dc17b703ae32573",
+    "MinorStrip.lean": "80c41862c03b8c124b5a141bd7e87ec8018fc1fd677d4633c4a047e3d367925f",
+    "MinorTransfer.lean": "0350466f8282c8f370d36e6f131656c1ad6e25aa8b51931669e1c3bdc04caf07",
+    "MinorVolume.lean": "80f2b2329a77eba00fe06274b4161ad3721f1fab404bf01bb815702f9575a781",
+    "NearAll.lean": "99906f15a15f280eaf3569f4f74587f5ff4e5799b72cb7f6a6a45f125e8cfb01",
+    "NearAttach.lean": "0edc7451b0a22177f2b0d5677b3a62769543698c1908490b088235c274a972d1",
+    "NearCellCases.lean": "cd3580bcfe3b0f63c5b60b465a445b7d4365b88bc5ec6871843b18bb08c6b691",
+    "NearChainCell.lean": "fd7facb055476dc0359dd48ee9e24264fc99f0bca3254aadcffa21debf38e604",
+    "NearChainDefs.lean": "5360db68e650e9c95be8c13cb28845fa3230c64e107a3914bbd4c1b35045bedf",
+    "NearChainRow.lean": "3785813147dbdf73c312eeb6952fdf9ed8def37142a6e4b6fedf51732e3d4a99",
+    "NearFeeds.lean": "fc094e89241ffd64fce8fe613b4415d4717432c33f89ccea24a44b3cc50d0668",
+    "NearInner.lean": "c9b9aa3bfd55320d3678ebd443a64a51493c243ab25179b655df92869a673044",
+    "NearJoint.lean": "5aaf9c30afb218fcf5ff5793236b75546e7fa8ffc8550ccb3270ae66f852b4de",
+    "NearOuter.lean": "efa107a9d1af95551cdfc71c7a4b20f9aa29c4e9c29fbd3a2fde8df01f2203a8",
+    "NearPotential.lean": "c2280792c931e745eb2cfe3c89394a9ba4d66759f3fe618d9da48fe57835b6cc",
+    "NearPrices.lean": "1e3a988e75ad8a01de8bc2f0f6a967c1722315ae6d2a8ba8db85347ce002b477",
+    "NearPrivateRules.lean": "7ac73f1188650f4e2a7f9b214a570dc15b5d17452d40ba6a45836bae81930fe0",
+    "NearRate.lean": "a341283cd34e61370c6c1ad3b3e1151f5dfb8432040b0fd5c671e44b75bda3b6",
+    "NearRowCases.lean": "2a86a62251114692a41ff8eb8c9f6e5c5c630070543ce0e5acc1ab6fdf7bcf47",
+    "NearSinkRules.lean": "cb72b1122e78dd707d2327fe72679cf706aeaa32b9c51118d8174244d4e3019d",
+    "NearThreshold.lean": "21045ce33b7c7ee17d6d14ad5889db09f63815daf79fc435cf953db5773b8a1d",
+    "NearTotalCell.lean": "18d98b3d4c5b8a67f2f548d882340b890ab5db0050d424dc31b3080b17eef43a",
+    "NearTotalRow.lean": "78f76b4e91311b843c86c301c4659b33ce1b66619fbb550f9a6d621a1b05a529",
+    "NearView.lean": "2e9f61a9ff033d8e050123ef4c01b31a7f17f66b724253c8d7c338cdeaa9317a",
+    "Occ.lean": "79a0f4072a6bc5242650fc7f7b406acf2a560ed607fdf537a5e18d2334983680",
+    "OccBlock.lean": "29bd79f884e78a857fe57452ad8cdddb07c2ddda1db50d74fe2873f876123277",
+    "OccBridge.lean": "c535c5bd8c06e1d3609dbd8c630d8d2bd83540bbf1e5a9f762add83dd34ebb36",
+    "OccJensen.lean": "011ecc7a749d717702fe1ea408025e21860903bd2cc52779fbbcf8a70855c130",
+    "OccLinear.lean": "2cfa2d5ab5aca247d7a76d45ec8e19caad47bcb8bf3d704f7d4d2ac4ec7b9a57",
+    "OccMass.lean": "ea0e5c51f2aabbccf0adeabdf642a46e16b1998b9564778365c32af6a9b8a1ec",
+    "OccSplit.lean": "f569ae81474a55245138da69fa69a82ae45a4191048ae569f4a2218c083ef327",
+    "OccStep.lean": "fc8cdeb543312823bbe5618f6d51fa76df12aee4f9e9a50fba20e341d8ccef74",
+    "OccWidth.lean": "323ebe311f28758594e948055a99e18c34f9e2113e04cd64ee264cbe837aa816",
+    "OrderF.lean": "af27ee160eea6f618d243559430098510fdc832711496ed5939633e11d4a915c",
+    "OrderFList.lean": "9ce004325f893476a42dbe377cb512ab6f085f023d4aa471d9e6e4b926876fd8",
+    "OuterComplete.lean": "b011b7bd0402c089c93e2862750decee0b2dd3c198756fab9574eba33922bfd8",
+    "OuterEquality.lean": "d10ae1ecac496b05744cca69fff73f8b489f926d8e79bf0a5623c9182772577d",
+    "OuterReach.lean": "06ebe43ccd58027bdf5c1696992aa5b8f7aabd18f399c44be934bbcd032eeede",
+    "OuterSound.lean": "d1d2148a5f1cd5307d763d8c5c9098f32035da9b6f8d3d1ef38ed3955ef38ffe",
+    "OuterWires.lean": "bb874a1e111f77887c9b2c5c5315ba96be15fd8e3963ed9f4184ea85b898c4b7",
+    "PacketTrim.lean": "9ec0c7a4f192e04e9aeab6aa03cafc57f5a1d97b60c4201e5ab02675131bf4f9",
+    "PathsGate.lean": "9319e72b3d83d3e26cab90159023a8eee73a85a2116aaf865977704685ea50cf",
+    "Phase.lean": "34e298dc44aac70e3787f80b6d4d264a4ca717969ed9578bd40a45eb30e2c888",
+    "PlanarLower.lean": "e421417eaeb427b010ae61750c208081d629f79e30d63fbccc69bcfae91e98d4",
+    "PlanarLowerBags.lean": "e39bda812a9914442299adf50cfa99be830ec9764f4359a25b5e116abf854b67",
+    "PlanarLowerBook.lean": "d24fca9b3fc55c62b3456343b3425ffb64caaa7cd9be5afac4de8ea85050ac09",
+    "PlanarLowerChain.lean": "c77743670fec9c44bebcb93f75dd799ee135314a1e613e5eb13dc40141777a3e",
+    "PlanarLowerDAG.lean": "51187903cb69183e9d3d58f9c52feac93caaa8a64b8b1ac39fae9fdfb72af741",
+    "PlanarLowerSummary.lean": "897c2eecaae0e33d4c94d49ce5afdddde500b13e8dc632a2b16c17977d78bbc0",
+    "PlanarLowerValid.lean": "68cba5a0873395e3309681e5613fa5abab63312ed8df5b93899b239ae8f0f358",
+    "PlanarSep.lean": "6edffd87b82f1991746eabda496cfbb48da095c5788eb62ca41a63ac0edd213c",
+    "PlanarSepDisk.lean": "e19cbba050bf683a185ad8a44b97a450ee20b32ac4edfd2c85eceb497e4ad6b0",
+    "Projected.lean": "dbaa01f880867105b380e33743dd0d1f131c5a1c5c1261bca418c4b4cff61965",
+    "ProjectedArray.lean": "ba76074710726fb768779bd17817add8526fb4125aa87e97cfa5b086169781a5",
+    "ProjectedBundle.lean": "b08e9ae843389b12dbc1940ba226d982278dcc24042004b0c767888003387389",
+    "ProjectedChain.lean": "497a3262664d8a7674e182586ee9ba9c12366e57102ded109896815f3c2f09f7",
+    "ProjectedConcat.lean": "8cf663ef30586937a239abb038dcda90f9ea3563a8b0a6ce2848c18679ebeeff",
+    "ProjectedEndpoint.lean": "786fb88900949bbd64e7838f01d30e904709626b72d1855126f4cae3cd5065e4",
+    "ProjectedHits.lean": "206a479188a15b31a01eac2000985980ba60ae7a10273c29fa705f0254944829",
+    "ProjectedInside.lean": "639342f35b667794eeaeb650cbf64141ef7df35607ab87d46b901153a2d221fc",
+    "ProjectedLayers.lean": "fc7484681954ecbde35c482c7828398b57db50cf70593947d1834bac84335069",
+    "ProjectedList.lean": "4f6719b0ce04845b33fd4fad529f745477ad614a1691d197cf5e055864a013a8",
+    "ProjectedOrder.lean": "0df416ce0cb5f61ead751049624b07b08e76f33dbddc094d8b3711c00543e142",
+    "ProjectedPrices.lean": "7e1f6c3e0bfdc0b25ac7205a9b2b20b0acd836e379ebc2d25c0c23c7b0f75f72",
+    "ProjectedRoles.lean": "3c22c5bc0fba88cbba27a8001f5b756fc9718d835f8d969fd0ee47b1ad141d2c",
+    "ProjectedSink.lean": "b203a4261a8bc7ba10cd00dc9de1850ae0541b67a6b472c59f1adca54204af35",
+    "ProjectedWinners.lean": "050c9eb01eff7771f5a497ec35300f10fd7fd8542d32ece9d20e280b05a9bbc2",
+    "RecursionBase.lean": "9d12bc6291d152713fb71548a4301706ff67c44b49994509b67849ee0926a026",
+    "RecursionComplete.lean": "3b5bee4f7141128deae487fd223f71ed023243c728bcb62a5fc3d037ea7ba66c",
+    "RecursionEstimate.lean": "5e16fabd2e582a3bf123c2f9016db36d2141d94ded7687b81c1a5c6b9288d641",
+    "RecursionF1.lean": "9b9d65ca8c155ac5917348f0328474c4e0f09d10dd00f96bbd2343448732be16",
+    "RecursionLaw.lean": "60309723b9c585859ebac55accc96cc83210c242814cd4d7f97790b0456f9c10",
+    "RecursionStep.lean": "13a07cd587ed65c2907f1fd7956d494625cbdae913f5414185deca039cbe60fe",
+    "Reflected.lean": "e428b9cfdba5a25470969d52ec72765c61b1715eb7d93ffca9a9c45879478b7c",
+    "Review.lean": "2611890bbdcb19d8e9eab9080f14e51e484df6fca22563f4834c17c12ee93359",
+    "Rotation.lean": "d76619fea92f12a68e021b3eaf7c2ffcd52abf916ce0baed7c908948fd28fdfb",
+    "RotationFair.lean": "c6bf0fd1250d2559ede8eff8612f4046c1bb7a278fa41b5a83c6325bc9525016",
+    "RotationGroup.lean": "629330f98b92cde5bee3f3e217fc68bc9f8edb09df0aa8af540ab2b0f1dbbc90",
+    "RotationLemma.lean": "9fb10f8fbd7b3808fb420f74e1069e56959d79d9721fbd5beb74001119a06a99",
+    "RotationLinear.lean": "83385a7dd7941e62a9fd926cc11f30713523b538579d17b198dcc49b73aa5d4d",
+    "RotationLog.lean": "e533cb6021888712fd909ed273f8c487e5b3d1528301625161de8dd412d2fa02",
+    "RotationPattern.lean": "dd0d87cdeb61f82015b1df27a336cb9a6903100e7b9b60e26eff71e923741933",
+    "RotationPhase.lean": "459f716e88b808bc17b5f461e7353b6ce3c9383d21c6227e4dcd48bb1357fc83",
+    "RotationPositive.lean": "f7dca64b0e05f1958bc506c8f2cbc18ba8226ee3c4c7b26eba32326f20c49db6",
+    "RotationRows.lean": "b39eb8d60ba3382bb90cd2a8c31b704d6dbe4bf0f209e64ba20abfb6ffe0eb47",
+    "RotationScalar.lean": "c8b8cb7cc5dd0d13772e0ce22e622d38da60cd1cad0b571ced927db3e350b176",
+    "RotationScale.lean": "b3d34c4b214c333397748fb33bccd58eb4ff4ce5f181a154fb923d6990dc55c5",
+    "RotationStable.lean": "c01794ea7049b002b07ec3d0b01146a13b4b6995e95275487d97980b582b4cd2",
+    "RotationTail.lean": "5a12795f9507da22e3fe7d005609ad142a33ca40507f4ae023bac592ee6f615c",
+    "RowGlue.lean": "e99c5deca979964e9894e2948c474b06a470c8fdfb84e1143c59fa43f20ef39c",
+    "Sampling.lean": "56e413cb6a315f5728d0a11f48c62f57ed5d12d776202d00cc488d99e0489142",
+    "SamplingAssemble.lean": "d0ca628b6f41e2913a9c69bb51336633f22ba13b6fc3e2b9f7550e30630ee6cb",
+    "SamplingBernstein.lean": "c8549ab81b6e972643d69b8d770355eac526d1920a3cf0dc851cfbce33f63d59",
+    "SamplingBuild.lean": "5a59743def3b5f8cd9c68202a47945b9ca85ff90b37886888c6f07bdb2d16f26",
+    "SamplingChoice.lean": "4fffc4bb1307c13311a375b0c78a466401995f26a2ff18eee2985b63d41c9862",
+    "SamplingConclusion.lean": "9134ec74091f24e560fc40ec72afaf4e9bd6da5534e175ff0ae684710c9995e3",
+    "SamplingFinish.lean": "42eb65180d183f812d4e640dfeceb1669f1f97a90655f3f6cd3b42f84c735f86",
+    "SamplingGlobal.lean": "b7d3886d1933c340316a41a9ef71d783a1b9252042c83830bc0b895ef5944111",
+    "SamplingHost.lean": "ad0a59c42af6447163e4078b702a25c1fc04e010126ac391e5731acb58990103",
+    "SamplingIncidence.lean": "29f83cea3b0513cb6ce94f09b2f22244e7a7740d1ca0a023b74bd2c84f495f23",
+    "SamplingInterface.lean": "fc2cc8d24a44d3fbd13b30b043447be3ac8eac143550311966b38ebc323ea2eb",
+    "SamplingJoin.lean": "f6baf86bd93b7b2d2acaf540ab7fa00f9101e9863d11b36e2153861221a84249",
+    "SamplingLabels.lean": "f59c4d9f16451d8897848c0fa1f51e7b55efbce21909aee1983e5d3ec828fff0",
+    "SamplingLayout.lean": "dfd750cba028339bd05a2e115070639d0d6f0fe160fea6a32bd4a188cea0f141",
+    "SamplingMass.lean": "7eb1e8cdc482c9d0f90c6ba15151ef0ab3b311fedb47cdf01d7570c0d8295700",
+    "SamplingMotion.lean": "c3a0303bf482da87ac7601d2ca63826e7f4be415b5a42d57470a29fff607c659",
+    "SamplingOp.lean": "de0a1dbb0de4aca4d62098a955e194411ee7929dba430268519b8c967f5b855d",
+    "SamplingProduct.lean": "071564deb27481a2a8c28209ac5aab56a3cbc727ce659e513de784e18db82abd",
+    "SamplingSafe.lean": "0b23f6707f6d79ba05ad9d8b573d1bb7e2ea3d95d323c77dcdc9d92b2f155b70",
+    "SamplingTables.lean": "cc75e809edcf547213ab15c45bdf988de94fa05b068b0dfd1656c4595ac7953c",
+    "SamplingUniform.lean": "02027485122cc2b94269f8c5576d869e18b0479981d503e3be754a7e5f9f2b38",
+    "SharedWalk.lean": "c8ac910cb0fe24a99b8d10cd72ad614ba2580a744625e13e012765fbe6492ca7",
+    "Shift.lean": "ac78cbce3573ddd69130938bc0493890fc0adb3566b548ee284725c441d1c0fe",
+    "ShiftOcc.lean": "708d538e98b6ba0cc5bb55b39ce87c71e898c68487bf9838697292ae3c880698",
+    "SiteCount.lean": "162d434dda800a3218ee1d38c437a8e92021c65bc6800798a5ed12d4b0c6e94c",
+    "SnakeArray.lean": "45e4659ee8f5e145a6aefc261cd81d6efccea22c51d14f8d11788dd7c42f4e11",
+    "SnakeBox.lean": "106943812c24155b158e01ef91b378bcf7509ecd8ce56c7f217ba7e2183749ea",
+    "SnakeBudget.lean": "0caa75cf21cf323545919cf26ca2a82a64aed2cab2f0d675cd832e1c812a59bf",
+    "SnakeDigit.lean": "59f2258fdcffe74adac99edff5da0b3e463601126743d1735b4ecb32717b4605",
+    "SnakeFinite.lean": "9684bf705048a3b09d789567cf9790fba5b96226cc2e00fe7f1c7e75976a5712",
+    "SnakeHard.lean": "8bc6e6d3ce1fe26c2c257e96691f9539cd56b14f44673d476882347722e7eff1",
+    "SnakeInstance.lean": "d4512dc820cbc202a83ca1de0b6d34e4898abdb7cda9750cd2672d98522b9b65",
+    "SnakeLines.lean": "84d5e1d67c5c8c36b951bffccd8bc3eb13d6454426dcdddf86b046e90da359b1",
+    "SnakeRank.lean": "28990c84dbb4f66f4e89da138a3e4368e8c643f5d0ecf8fa3d2701b7db9ac3de",
+    "SnakeTranslate.lean": "a9a682c8ef16bf60eb9b83bd80a65279b1441ebf49e3a7072e1a42e7b5c980c1",
+    "StepEnd.lean": "130ef33b77fe009d4c1a1d365ce1c2b2dedee77d4d5fef028ff0c3a08689a49d",
+    "StepSuffix.lean": "ea38336fb49cf9a546ba149939cafa2be925217b4da5dfaa192a61f76cab25c1",
+    "Strip.lean": "2bffe7dc392b28e1383b468a458e43e37af84a200655b16a7eac9abd8f705ea1",
+    "StripAnnulus.lean": "af0fd1dd5cd169fd052bca49fa0b16d5281fc308791494aefefa699cc1c7df3b",
+    "StripGeometry.lean": "9dbb5496117f8551f4217c1885350ad4505cbcb7eb654e46a5c259d7fe8dc856",
+    "StripMatch.lean": "415f082f49090ed923809645f9e9cae956a3dc1bff979b065b426205e234cd22",
+    "StripPlanar.lean": "7ed0cf971239e26ee4701b06dfc7a608de08e66a73dea60156aeb6990eee3e01",
+    "StripRows.lean": "7cce0b0a352e440cd5d8312dc31c33697f0e2cc4c7c355ed27886e35d7ebc4bf",
+    "StripTransfer.lean": "09685279674fe1891dad7ebeda58ee78acb44c7def6dac23551afc7ad381ce6c",
+    "StripTwin.lean": "00a8da770c5e33f792e752d4216049929951049d3de0042f81034496dacb027a",
+    "Survive.lean": "63b5f1aec7af21202ec4f4e63a7ed8a25ea8da596fbd5120f153725d3c0f34dd",
+    "SurviveDefs.lean": "90486d08ab5109cc52d999f0d44acd442f54c1499e9a122f677c0f59956a9ea5",
+    "SurvivePath.lean": "adce670a02cc94175d60da70b46a4bc1f33b07a461e15ad9516570e7307ea6e7",
+    "Undirected.lean": "9c38e933dd060cac9a7821a1c595a98509f0fc342bd24c6d3470d4c532866b92",
+    "Virtual.lean": "b1c026b92cabe34acbee75eba8ceb0f9ed70a141df4713319d6112334af6f795",
+    "VirtualCover.lean": "7464cbc86ccc40fe5d9b0baef00f5c93a7bb649898cafbe8dc3210dbdd4f4caf",
+    "WidthApprox.lean": "4d331f12505ccb8dcdea9a3d9063c53d185112c679f6e8214462c85ee762e1bd",
+    "WidthChains.lean": "6fc37956965d237be20f373a8f793d2a204376cdb3299358b81e0daf60bcf14b",
+    "WidthCount.lean": "1a2d174d71aed056f0fabb05e3d073f631ef88e292aa1fed32bd1abce081f885",
+    "WidthDet.lean": "a289fff7b02261e0b3199ab84cdb31407c3a62c7a2650dd929480a697a4fb2df",
+    "WidthDict.lean": "1c550887bcae805dc7f09312a0ded3aa1f78531d55d9096127479fe5366f250b",
+    "WidthLP.lean": "8cfb37068b15477dbb787b055ca3bcc0f36cfd29d2818fae5153b8cd7ae8a8ba",
+    "WidthMain.lean": "88246cc0258452a3cd84ba57aafe0e264443b2c0690c14abfaabf8ad9a88fdd1",
+    "WidthPlanar.lean": "88dfbeca855fdd11151a807375665675e69a850896e423b3ce77c26439b27d00",
+    "WidthProfile.lean": "22951217fe049322bb8d8bc53add9ccbb544d5f9ff4d4c6ce96a6f87eaf57b31"
+  },
+  "axioms": {
+    "BitScale.Chain.book": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.Chain.peak": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.Chain.shortLower": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.Chain.valid": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.Chain.width": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.Compression.dimension": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.Compression.longest": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.Digits.actualLayout": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.Digits.budget": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.Digits.cellLast": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.Digits.cellSeal": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.Digits.certCell911": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.Digits.certRow611": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.Digits.chainIncides": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.Digits.crossLines": [
+      "propext"
+    ],
+    "BitScale.Digits.crossLinesSuffix": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.Digits.crossed": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.Digits.crossingsCount": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.Digits.detourOut": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.Digits.dyadicBits": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.Digits.innerG": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.Digits.innerV": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.Digits.joint": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.Digits.nearAll": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.Digits.nearPenalty": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.Digits.nearReal": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.Digits.nearThreshold": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.Digits.orderedLines": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.Digits.outerG": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.Digits.outerV": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.Digits.physical": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.Digits.privateSignals": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.Digits.rowSeal": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.Digits.sealCellG": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.Digits.sealCellV": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.Digits.sealRowG": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.Digits.sealRowV": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.Digits.sigSink": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.Digits.stepsCount": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.Digits.stepsMem": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.Digits.tagCount": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.Digits.uniquePairs": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.Fraction.build": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.Fraction.crossingDouble": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.Fraction.decodeCell": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.Fraction.decodeRow": [
+      "propext"
+    ],
+    "BitScale.Fraction.expandCell": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.Fraction.expandRow": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.Fraction.failedMass": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.Fraction.forceCell": [
+      "propext"
+    ],
+    "BitScale.Fraction.forceOuter": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.Fraction.forceRow": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.Fraction.localBounds": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.Fraction.localFailure": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.Fraction.localFailureVary": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.Fraction.longPath": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.Fraction.nearFull": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.Fraction.nearPeak": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.Fraction.noSwitch": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.Fraction.outerPass": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.Fraction.signalCell": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.Fraction.signalOuter": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.Fraction.signalRow": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.Fraction.strongExtend": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.Fraction.surviving": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.Fraction.twoLevel": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.Heavy.liftPacket": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.Interpolation.budget": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.Interpolation.fullRate": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.Interpolation.interpolate": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.Interpolation.logAllowed": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.Interpolation.logWord": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.Interpolation.rateOfBudget": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.Minor.activeRecovery": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.Minor.activeTwin": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.Minor.baseSelected": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.Minor.beforeRow_eq": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.Minor.bodyDiag": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.Minor.countStable": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.Minor.detLower": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.Minor.extendRows": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.Minor.extract": [
+      "BitScale.Minor.gramExpansion",
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.Minor.feasibleRecovery": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.Minor.frequency": [
+      "BitScale.Minor.gramExpansion",
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.Minor.largeStripsOfPhase": [
+      "BitScale.Minor.gramExpansion",
+      "BitScale.Minor.gramHadamard",
+      "BitScale.Minor.gramSplit",
+      "BitScale.Minor.minorMul",
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.Minor.magnitudes": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.Minor.minorLI": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.Minor.movedStable": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.Minor.occupied_lower": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.Minor.occupied_sum": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.Minor.phaseBound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.Minor.phaseToStrips": [
+      "BitScale.Minor.gramExpansion",
+      "BitScale.Minor.gramHadamard",
+      "BitScale.Minor.gramSplit",
+      "BitScale.Minor.minorMul",
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.Minor.pickPerm": [
+      "BitScale.Minor.gramExpansion",
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.Minor.recoverVolume": [
+      "BitScale.Minor.gramExpansion",
+      "BitScale.Minor.gramHadamard",
+      "BitScale.Minor.gramSplit",
+      "BitScale.Minor.minorMul",
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.Minor.rootsMany": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.Minor.rowBodyZ": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.Minor.selectMinor": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.Minor.selectedWeight": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.Minor.selectionMass_sum": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.Minor.simultaneous": [
+      "BitScale.Minor.gramExpansion",
+      "BitScale.Minor.gramHadamard",
+      "BitScale.Minor.gramSplit",
+      "BitScale.Minor.minorMul",
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.Minor.theoremF1": [
+      "BitScale.Minor.gramExpansion",
+      "BitScale.Minor.gramHadamard",
+      "BitScale.Minor.gramSplit",
+      "BitScale.Minor.minorMul",
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.Minor.theoremF1_of_phase": [
+      "BitScale.Minor.gramExpansion",
+      "BitScale.Minor.gramHadamard",
+      "BitScale.Minor.gramSplit",
+      "BitScale.Minor.minorMul",
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.Minor.weightedSelected": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.Occ.columnBlock": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.Occ.compoundBound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.Occ.detTuple": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.Occ.exteriorBound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.Occ.gainSum": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.Occ.imageCount": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.Occ.logSum": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.Occ.mkSlice": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.Occ.occupancy": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.Occ.recurse": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.Occ.singlePattern": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.Occ.sliceOfRows": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.Occ.swapAll": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.Occ.tensor": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.Occ.viaRows": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.Occ.weighted": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.Occ.widthLaw": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.OrderF.group_sorted": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.OrderF.ord_lt_iff": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.OrderF.rankLists": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.Padding.exactStrict": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.Padding.exactWeak": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.Projected.Array.allDisplacements": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.Projected.Array.allRowsWin": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.Projected.Array.allWires": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.Projected.Array.arrayMass": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.Projected.Array.cellComplete": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.Projected.Array.cellCross": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.Projected.Array.cellMotion": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.Projected.Array.cellPartWinner": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.Projected.Array.cellRecover": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.Projected.Array.cellWin": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.Projected.Array.chainMem": [
+      "propext"
+    ],
+    "BitScale.Projected.Array.chainRequest": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.Projected.Array.chainWins": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.Projected.Array.codeSize": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.Projected.Array.directRequest": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.Projected.Array.eqWins": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.Projected.Array.extPositive": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.Projected.Array.feeUnique": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.Projected.Array.fullPositive": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.Projected.Array.innerCosts": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.Projected.Array.innerWinner": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.Projected.Array.localCellWinner": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.Projected.Array.lower": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.Projected.Array.meetAt": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.Projected.Array.outerComplete": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.Projected.Array.packet": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.Projected.Array.packetHeavy": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.Projected.Array.positive": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.Projected.Array.preserveCell": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.Projected.Array.preserveOptimal": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.Projected.Array.pullCell": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.Projected.Array.pullback": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.Projected.Array.rawLoss": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.Projected.Array.realRequests": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.Projected.Array.reorder": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.Projected.Array.rowLower": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.Projected.Array.rowMotion": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.Projected.Array.rowsHit": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.Projected.Array.rowsSync": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.Projected.Array.smallPacket": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.Projected.Array.weakWinner": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.Projected.Array.wireTight": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.Projected.Prices.crossPrices": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.Projected.Prices.innerDiscounts": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.Projected.Prices.localPrices": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.Projected.Prices.noSwitch": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.Projected.Prices.outerDiscounts": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.Projected.System.chosenConcat": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.Projected.System.concatCert": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.Projected.System.concatenation": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.Projected.System.decompose": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.Projected.bridgeMinimum": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.Projected.cellDisplacement": [
+      "propext"
+    ],
+    "BitScale.Projected.digitRigidity": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.Projected.distinctOD": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.Projected.forceTrack": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.Projected.joinedCost": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.Projected.rowSuffix": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.Projected.uniqueEntrance": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.Rect.packing": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.Rect.strictFamily": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.Rect.strictLower": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.Rect.strictPeak": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.Rect.strictRequestLower": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.Recursion.bigOfRound": [
+      "BitScale.Minor.gramExpansion",
+      "BitScale.Minor.gramHadamard",
+      "BitScale.Minor.gramSplit",
+      "BitScale.Minor.minorMul",
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.Recursion.grow": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.Recursion.initial": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.Recursion.mask": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.Recursion.oneGroup": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.Recursion.outer": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.Recursion.phaseEstimate": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.Recursion.phaseMass": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.Recursion.roundFromPattern": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.Recursion.roundVerified": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.Rotation.chosenVariance": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.Rotation.invLambda": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.Rotation.inverse": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.Rotation.largePattern": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.Rotation.lowerTail": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.Rotation.matrixDiff": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.Rotation.moments": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.Rotation.moved": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.Rotation.normalized": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.Rotation.orderedRotates": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.Rotation.phasePrefix": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.Rotation.positiveTail": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.Rotation.randomRotation": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.Rotation.remainder": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.Rotation.rotate": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.Rotation.rowEnergy": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.Rotation.rowPattern": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.Rotation.shortRotation": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.Rotation.smallPattern": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.Rotation.stableEval": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.Rotation.stableLinear": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.Rotation.weightEnergy": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.Sampling.Packet.trimHeavy": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.Sampling.Suffix.lastTwo": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.Sampling.Suffix.recover": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.Sampling.Suffix.wins": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.Sampling.balancedTransitive": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.Sampling.centerAction": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.Sampling.centerBound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.Sampling.cheapestFails": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.Sampling.chooseSlopes": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.Sampling.commonTable": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.Sampling.degree": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.Sampling.frameMotion": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.Sampling.fromPacket": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.Sampling.globalFailure": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.Sampling.heavy": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.Sampling.heavyTrim": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.Sampling.independentTables": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.Sampling.labelLoad": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.Sampling.layoutPositive": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.Sampling.localWinner": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.Sampling.makeTrips": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.Sampling.marginal": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.Sampling.normalized": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.Sampling.onLine": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.Sampling.onTrack": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.Sampling.packetLower": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.Sampling.probability": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.Sampling.productTransitive": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.Sampling.sampledLabels": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.Sampling.sampling": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.Sampling.slopeCeiling": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.Sampling.survival": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.Sampling.uniformEstimate": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.Sampling.variance": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.Shift.centralProb": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.Shift.collisionBound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.Shift.collision_eq": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.Shift.everyPoint": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.Shift.payoff": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.Shift.resample": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.Shift.rowGain": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.Shift.shiftGain": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.Shift.variance": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.Snake.aligned": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.Snake.assembled": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.Snake.cellLines": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.Snake.generalFraction": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.Snake.instanceHeavy": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.Snake.labelBound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.Snake.modLog": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.Snake.oneToOne": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.Snake.snakeBox": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.Snake.snakeHard": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.Snake.translated": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.Snake.wires": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.Snake.wordPairs": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.Strip.countMarker": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.Strip.curveContinuous": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.Strip.curveEnds": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.Strip.layoutInjective": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.Strip.markInjective": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.Strip.noCross": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.Strip.noVertex": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.Strip.oneColor": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.Strip.oneDisk": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.Strip.pathEntry": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.Strip.pathUnique": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.Strip.prefixUnique": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.Strip.rRow": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.Strip.reachLast": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.Strip.rowInjective": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.Strip.selectFirst": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.Strip.sinks": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.Strip.sources": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.Strip.tight": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.Strip.transferMinor": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.Strip.twinIndices": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.Strip.twinNoCross": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.Strip.twinNoVertex": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.Strip.twinOptimal": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.Strip.twinPeak": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.Strip.twinRecovery": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.Strip.twinTransfer": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.Strip.twoDisks": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.Strip.unique": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.Survive.backward": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.Survive.forward": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.Survive.lemmaD1": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.Survive.localPath": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.Survive.sparseExpansion": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.Survive.survive": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.Survive.survivors": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.Triangle.mod_iff": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.Triangle.notMinimal": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.Triangle.unitGenerates": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.WeakRect.packing": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.WeakRect.soleCycle": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.WeakRect.weakFamily": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.WeakRect.weakLower": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.WeakRect.weakPeak": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.WeakRect.weakRequestLower": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.Width.Gate.decompose": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.Width.basisApprox": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.Width.bitsOrder": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.Width.canonical": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.Width.determinant": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.Width.dictionaryOfLists": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.Width.gatePaths": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.Width.gateSupply": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.Width.gatesFromTree": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.Width.linearEdges": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.Width.rankSum": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.Width.selectGates": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.Width.signRecovery": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.Width.sparseWidth": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.Width.treewidthUpper": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.Width.weightedProfile": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.Width.widthProfile": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.Width.widthUpper": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.WidthThree.book": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.WidthThree.dagLower": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.WidthThree.lower": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.WidthThree.valid": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.WidthThree.width": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.allPairsUpper": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.boundedSystem": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.cellValid": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.chainClass": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.chainCost": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.chainExists": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.chainLength": [
+      "propext"
+    ],
+    "BitScale.chainLower": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.chainMinimum": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.chainUnique": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.chainWalk": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.columnValid": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.compressProfile": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.covers": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.cross": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.cycle": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.distancePotential": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.double": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.dropWalk": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.equalGap": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.existsOptimal": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.finiteSharp": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.forceTest": [
+      "propext"
+    ],
+    "BitScale.forceTie": [
+      "propext"
+    ],
+    "BitScale.gap": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.generalRootUpper": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.inclusionLower": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.liftWalk": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.listBest": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.optimal_iff": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.orderCompression": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.pass": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.preserveRows": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.profile": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.rankLimits": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.rankStrict": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.rankedArc": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.realized": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.rectangle": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.rowValid": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.shortPrefix": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.simplifyWalk": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.sizeChoice": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.smallRootLower": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.smallRootUpper": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.sparseDet": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.suffix": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.telescope": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.theorem11": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.theorem41": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.tie": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.twoRootBound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.twoRoots": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.uniqueByOpt": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.weakDouble": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.weakPass": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BitScale.weakRectangle": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Boundary.Disk.alternating": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Boundary.Disk.boundary": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Boundary.arcValley": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Boundary.binaryGeneration": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Boundary.cone": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Boundary.cutTight": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Boundary.entryMonge": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Boundary.forcedCross": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Boundary.generate": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Boundary.layerDecompose": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Boundary.peak": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Boundary.sourceCover": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Boundary.theorem32": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Boundary.valleySum": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Boundary.virtualDistances": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Boundary.virtualSources": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "KleinSwap.Walk.join": [],
+    "KleinSwap.Walk.split": [],
+    "KleinSwap.allScale": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "KleinSwap.atMostOne": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "KleinSwap.badSmall": [
+      "propext"
+    ],
+    "KleinSwap.branching": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "KleinSwap.breakTies": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "KleinSwap.cauchyList": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "KleinSwap.claimedWindowCount": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "KleinSwap.commonCap": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "KleinSwap.cost_join": [
+      "propext"
+    ],
+    "KleinSwap.countLe": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "KleinSwap.crossDensity": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "KleinSwap.dagAllScales": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "KleinSwap.dagLogarithmic": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "KleinSwap.dagPreserve": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "KleinSwap.dagUnion": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "KleinSwap.degreeSquare": [
+      "Quot.sound",
+      "propext"
+    ],
+    "KleinSwap.denseColorPools": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "KleinSwap.denseExpansion": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "KleinSwap.density": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "KleinSwap.departure": [],
+    "KleinSwap.diag": [
+      "propext"
+    ],
+    "KleinSwap.directedBound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "KleinSwap.directedBranching": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "KleinSwap.directedMoment": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "KleinSwap.embedding": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "KleinSwap.energyBound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "KleinSwap.entropyBound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "KleinSwap.excess_bounds": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "KleinSwap.exchange": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "KleinSwap.forcedReverse": [],
+    "KleinSwap.greedyFour": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "KleinSwap.incidence": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "KleinSwap.interchange": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "KleinSwap.lemmaFour": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "KleinSwap.lemmaFourParams": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "KleinSwap.longRoutes": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "KleinSwap.massExpansion": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "KleinSwap.massLe": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "KleinSwap.noTriple": [],
+    "KleinSwap.noWindowPattern": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "KleinSwap.orderOfMem": [
+      "propext"
+    ],
+    "KleinSwap.orderedConsistency": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "KleinSwap.pairIdentity": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "KleinSwap.pathsEq": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "KleinSwap.perturb": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "KleinSwap.pickThree": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "KleinSwap.pickTwo": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "KleinSwap.potentialDrop": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "KleinSwap.retainedSize": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "KleinSwap.sameSegment": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "KleinSwap.segmentBranching": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "KleinSwap.segmentCount": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "KleinSwap.segmentLogarithmic": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "KleinSwap.separatedSums": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "KleinSwap.simpleEquiv": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "KleinSwap.symmetricTies": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "KleinSwap.theoremOneDAG": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "KleinSwap.theoremOneUndirected": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "KleinSwap.totalAdd": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "KleinSwap.totalCong": [
+      "propext"
+    ],
+    "KleinSwap.totalConst": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "KleinSwap.totalMono": [
+      "propext"
+    ],
+    "KleinSwap.totalMul": [
+      "propext"
+    ],
+    "KleinSwap.undirectedUnion": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "KleinSwap.uniformDeviation": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "KleinSwap.uniqueSegment": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "KleinSwap.varianceControl": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "KleinSwap.winOrder": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "KleinSwap.winSize": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "KleinSwap.windowCount": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SharedWalk.lastArc": [],
+    "SharedWalk.simpleDAG": [
+      "propext"
+    ]
+  }
+}
