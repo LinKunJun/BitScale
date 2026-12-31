@@ -8,6 +8,9 @@ permissions:
 jobs:
   audit:
     runs-on: ubuntu-24.04
+    env:
+      LEAN_NUM_THREADS: "2"
+      PYTHONUNBUFFERED: "1"
     timeout-minutes: 180
     steps:
       - name: Reserve disk space for Lean and Mathlib on the hosted runner
@@ -29,4 +32,8 @@ jobs:
           lake update
           lake exe cache get
       - name: Build and replay axiom checks
-        run: python3 verify.py
+        run: |
+          (while sleep 90; do date -u; df -h /; free -h; find .lake/build/lib/lean -name '*.olean' 2>/dev/null | wc -l || true; done) &
+          monitor=$!
+          trap 'kill "$monitor" || true' EXIT
+          python3 verify.py
