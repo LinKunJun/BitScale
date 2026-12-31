@@ -1,6 +1,14 @@
 # BitScale in Lean 4
 
-Formal proofs accompanying BitScale. The [theorem index](THEOREMS.md) identifies the manuscript versions by SHA-256 and links each covered result to its Lean declaration. The [assumptions register](ASSUMPTIONS.md) distinguishes imported mathematical inputs from axioms reported by the kernel.
+[![arXiv](https://img.shields.io/badge/arXiv-2612.47681-b31b1b)](https://arxiv.org/abs/2612.47681) [![Lean](https://img.shields.io/badge/Lean-4.37.1-315782)](lean-toolchain) [![Lean verification](https://github.com/LinKunJun/BitScale/actions/workflows/lean.yml/badge.svg)](https://github.com/LinKunJun/BitScale/actions/workflows/lean.yml)
+
+**[How Many Bits Do Shortest Paths Require? Integer weights, real aspect ratios and planar boundary sources](https://arxiv.org/abs/2612.47681)**
+
+Peiyuan Lin · arXiv:2612.47681 · 2026
+
+Start with the [theorem index](THEOREMS.md) to locate a result in the Lean source and check the SHA-256 fingerprint of the manuscript. The [assumptions register](ASSUMPTIONS.md) distinguishes explicit hypotheses from kernel axiom dependencies.
+
+Appendix F.1 uses four matrix identities or inequalities declared as axioms. The assumptions register also lists explicit mathematical inputs for Sections 3 and 4.
 
 ## Build
 
@@ -28,3 +36,7 @@ The snapshot includes 228 Lean files and 492 selected declaration reports. [Raw 
 - `ASSUMPTIONS.md` records classical inputs.
 
 The formal statements specify exactly what was checked. The correspondence to prose is a separate mathematical judgment. This collection covers the results listed in the index.
+
+## License
+
+The code is distributed under the [Apache License 2.0](LICENSE).
