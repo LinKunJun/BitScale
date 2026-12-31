@@ -7,6 +7,10 @@ authors:
     given-names: Peiyuan
 repository-code: "https://github.com/LinKunJun/BitScale"
 license: Apache-2.0
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25821061"
+    description: Zenodo DOI for all versions
 references:
   - type: preprint
     title: "How Many Bits Do Shortest Paths Require? Integer weights, real aspect ratios and planar boundary sources"

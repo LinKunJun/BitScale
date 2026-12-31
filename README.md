@@ -10,6 +10,12 @@ Start with the [theorem index](THEOREMS.md) to locate a result in the Lean sourc
 
 Appendix F.1 uses four matrix identities or inequalities declared as axioms. The assumptions register also lists explicit mathematical inputs for Sections 3 and 4.
 
+## Archived release
+
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25821062.svg)](https://doi.org/10.5281/zenodo.25821062)
+
+Cite [v1.0.0](https://doi.org/10.5281/zenodo.25821062) to reproduce this snapshot or [the project DOI](https://doi.org/10.5281/zenodo.25821061) to reference all versions.
+
 ## Build
 
 Use Lean **4.37.1** and Mathlib **v4.37.1**. The toolchain and Mathlib revision are pinned in this directory. Run the following from the directory containing `lakefile.toml` with Elan, Lake and Git available.
